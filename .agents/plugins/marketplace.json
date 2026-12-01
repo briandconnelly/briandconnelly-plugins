@@ -71,6 +71,21 @@
       "category": "Utilities"
     },
     {
+      "name": "opendata-atlas",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/briandconnelly/opendata-atlas.git",
+        "path": "plugins/opendata-atlas",
+        "ref": "v0.3.0",
+        "sha": "b51f669fec684757f18cbb3fffe488d6a75d0c3d"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "orb-cloud",
       "source": {
         "source": "local",
