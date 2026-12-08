@@ -23,8 +23,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/briandconnelly/context-audit.git",
-        "ref": "main",
-        "sha": "d9ee65942a96beee54afc163c196c558125ae8eb"
+        "ref": "v0.2.0",
+        "sha": "e1f9af84657dc674b0f8a880d43376a78dac2ef4"
       },
       "description": "Flags third-party directives in skills, plugins, and MCP tool results that reach a coding agent",
       "category": "security"
