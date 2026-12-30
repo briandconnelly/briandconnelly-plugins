@@ -64,8 +64,8 @@
         "source": "git-subdir",
         "url": "https://github.com/briandconnelly/opendata-atlas.git",
         "path": "plugins/opendata-atlas",
-        "ref": "v0.3.0",
-        "sha": "b51f669fec684757f18cbb3fffe488d6a75d0c3d"
+        "ref": "v0.4.0",
+        "sha": "d05739040b3c9ddd18896869054d1b490d3993a3"
       },
       "description": "MCP server giving read-only access to public Socrata open-data portals: find portals, search datasets, inspect schemas, and run bounded SoQL queries",
       "category": "utilities"
